@@ -14,7 +14,7 @@ import { createNetworkConfig } from "@mysten/dapp-kit";
  * │ Modules: arena, hero, marketplace
  * └──
  */
-const PACKAGE_ID = "";
+const PACKAGE_ID = "0x2aa9abe8b182b854542df8d406bd6df15f9fc0073ce1c86b2ee1685ca05acd8f";
 
 const { networkConfig, useNetworkVariable, useNetworkVariables } =
   createNetworkConfig({
